@@ -6,52 +6,41 @@
 </script>
 
 <h3>how to play</h3>
-<div>Guess the <strong>WORDLE</strong> in {ROWS} tries.</div>
-<div>Each guess must be a valid {COLS} letter word. Hit the enter button to submit.</div>
+<div>Guess <strong>Baby Deasy's</strong> name in {ROWS} tries.</div>
+<div>Each guess must be a valid {COLS}-letter girl's name. Hit the enter button to submit.</div>
 <div>
 	After each guess, the color of the tiles will change to show how close your guess was to the
-	word.
+	actual name.
 </div>
 <div class:complete={visible} class="examples">
 	<div><strong>Examples</strong></div>
 	<div class="row">
-		<Tile value="w" state="🟩" />
+		<Tile value="a" state="🟩" />
+		<Tile value="m" state="🔳" />
+		<Tile value="a" state="🟩" />
+		<Tile value="n" state="🔳" />
+		<Tile value="d" state="🔳" />
+        <Tile value="a" state="🟩" />
+	</div>
+	<div>The letter <strong>A</strong> is in the name and in the correct spots.</div>
+	<div class="row">
+		<Tile value="a" state="🟩" />
+		<Tile value="s" state="🔳" />
+		<Tile value="h" state="🟨" />
+		<Tile value="l" state="🔳" />
 		<Tile value="e" state="🔳" />
-		<Tile value="a" state="🔳" />
-		<Tile value="r" state="🔳" />
 		<Tile value="y" state="🔳" />
 	</div>
-	<div>The letter <strong>W</strong> is in the word and in the correct spot.</div>
+	<div>The letter <strong>H</strong> is in the name but in the wrong spot.</div>
 	<div class="row">
-		<Tile value="p" state="🔳" />
-		<Tile value="i" state="🟨" />
-		<Tile value="l" state="🔳" />
-		<Tile value="l" state="🔳" />
-		<Tile value="s" state="🔳" />
+		<Tile value="a" state="🟩" />
+		<Tile value="g" state="🟩" />
+		<Tile value="a" state="🟩" />
+		<Tile value="t" state="🟩" />
+		<Tile value="h" state="🟩" />
+		<Tile value="a" state="🟩" />
 	</div>
-	<div>The letter <strong>I</strong> is in the word but in the wrong spot.</div>
-	<div class="row">
-		<Tile value="v" state="🔳" />
-		<Tile value="a" state="🔳" />
-		<Tile value="g" state="🔳" />
-		<Tile value="u" state="⬛" />
-		<Tile value="e" state="🔳" />
-	</div>
-	<div>The letter <strong>U</strong> is not in the word in any spot.</div>
-</div>
-<div>
-	This is a recreation of the original <a
-		href="https://www.nytimes.com/games/wordle/"
-		target="_blank"
-		rel="noreferrer">Wordle</a
-	>
-	by Josh Wardle with additional modes and features, allowing you to play infinite wordles. Switch
-	to infinite mode to play an unlimited number of times.
-	<br /><br />
-	Open the settings menu to see some of the additional features.
-	<br />
-	Written with Svelte, in Typescript by
-	<a href="https://github.com/MikhaD" target="_blank" rel="noreferrer">MikhaD</a>.
+	<div>The name <strong>AGATHA</strong> is correct.</div>
 </div>
 
 <style lang="scss">
