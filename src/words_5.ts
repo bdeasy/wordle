@@ -5,7 +5,7 @@ const words = {
 	],
 	// Words that are valid guesses, but could not be the final answer
 	"valid": [
-		"nadia"
+		"nadine"
 	]
 };
 export default words;
