@@ -88,17 +88,6 @@
 			<path d={icon} stroke-width="14" />
 		</svg>
 	{/if}
-	{#if tutorial}
-		<div
-			transition:scale
-			class="tutorial"
-			on:click={() => dispatch("closeTutPopUp")}
-			on:keydown={() => dispatch("closeTutPopUp")}
-		>
-			double tap a row to see a word's definition, or how many words can be played there
-			<span class="ok">OK</span>
-		</div>
-	{/if}
 </div>
 
 <style>
