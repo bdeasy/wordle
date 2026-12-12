@@ -23,11 +23,3 @@
 		<Stat name={stat[0]} stat={stat[1]} />
     </div>
 {/each}
-
-<style>
-	div {
-		display: flex;
-		justify-content: center;
-		gap: 8px;
-	}
-</style>
