@@ -9,9 +9,10 @@
 	$: {
 		stats = [
 			["Name", "Selene Eleanor Deasy],
-			["lbs.oz", "8.11"],
-			["TOB", "1200"],
-			["", ""],
+            ["Date of Birth", "Dec 12, 2026"
+			["Time of Birth", "1200"],
+			["Weight", "8lbs 11oz"],
+			["Length", "21in"],
 		];
 	}
 </script>
