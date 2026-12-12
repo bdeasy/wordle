@@ -4,8 +4,8 @@
 </script>
 
 <section>
-	<div class="stat">{stat}</div>
 	<div class="name">{name}</div>
+    <div class="stat">{stat}</div>
 </section>
 
 <style>
@@ -13,7 +13,6 @@
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		width: 60px;
 	}
 	.stat {
 		font-size: var(--fs-large);
