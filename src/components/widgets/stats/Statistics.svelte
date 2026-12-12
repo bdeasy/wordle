@@ -9,7 +9,7 @@
 	$: {
 		stats = [
 			["Name", "Selene Eleanor Deasy"],
-            ["Date of Birth", "Dec 12, 2026"
+            ["Date of Birth", "Dec 12, 2026"],
 			["Time of Birth", "1200"],
 			["Weight", "8lbs 11oz"],
 			["Length", "21in"]
