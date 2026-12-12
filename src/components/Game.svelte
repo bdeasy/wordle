@@ -85,8 +85,7 @@
 			if (game.lastWord === word) win();
 			else if (game.guesses === ROWS) lose();
 		} else {
-			toaster.pop("Not in word list");
-            toaster.pop(`${game.latestWord} doesnt match ${word}`)
+			toaster.pop("Not in name list");
 			board.shake(game.guesses);
 		}
 	}
