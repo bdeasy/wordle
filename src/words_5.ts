@@ -4,11 +4,11 @@ const words = {
 		"Selene"
 	],
 	// Words that are valid guesses, but could not be the final answer
-	"valid": [
-		“Aamani”,
-“Aamena”,
+	"valid": [		
+“Aamani”,
+"Aamena”,
 “Aashna”,
-“Abigel”,
+"Abigel”,
 “Adalee”,
 “Adalia”,
 “Adalyn”,
