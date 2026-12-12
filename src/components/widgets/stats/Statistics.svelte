@@ -8,7 +8,7 @@
 	let stats: [string, string | number][];
 	$: {
 		stats = [
-			["Name", "Selene Eleanor Deasy],
+			["Name", "Selene Eleanor Deasy"],
             ["Date of Birth", "Dec 12, 2026"
 			["Time of Birth", "1200"],
 			["Weight", "8lbs 11oz"],
