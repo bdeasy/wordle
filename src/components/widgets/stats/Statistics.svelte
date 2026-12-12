@@ -20,8 +20,8 @@
 <h3>Baby Stats</h3>
 {#each stats as stat}
     <div>
-		<Stat name={stat[0]} stat={stat[1]} /><br />
-    </div
+		<Stat name={stat[0]} stat={stat[1]} />
+    </div>
 {/each}
 
 <style>
