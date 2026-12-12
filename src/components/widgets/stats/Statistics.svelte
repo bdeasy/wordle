@@ -8,34 +8,18 @@
 	let stats: [string, string | number][];
 	$: {
 		stats = [
-			["Played", data.played],
-			["Win %", Math.round(((data.played - data.guesses.fail) / data.played) * 100) || 0],
-			[
-				"Average Guesses",
-				(
-					Object.entries(data.guesses).reduce((a, b) => {
-						if (!isNaN(+b[0])) {
-							return a + +b[0] * b[1];
-						}
-						return a;
-					}, 0) / data.played || 0
-				).toFixed(1),
-			],
+			["Name", "Selene Eleanor Deasy],
+			["lbs.oz", "8.11"],
+			["TOB", "1200"],
+			["", ""],
 		];
-		if (data.guesses.fail > 0) {
-			stats.push(["Lost", data.guesses.fail]);
-		}
-		if (data.hasStreak) {
-			stats.push(["Current Streak", data.streak]);
-			stats.push(["Max Streak", data.maxStreak]);
-		}
 	}
 </script>
 
-<h3>Statistics ({modeData.modes[$mode].name})</h3>
+<h3>Baby Stats</h3>
 <div>
 	{#each stats as stat}
-		<Stat name={stat[0]} stat={stat[1]} />
+		<Stat name={stat[0]} stat={stat[1]} /><br />
 	{/each}
 </div>
 
