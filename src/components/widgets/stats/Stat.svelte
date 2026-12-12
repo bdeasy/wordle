@@ -3,15 +3,15 @@
 	export let name: string;
 </script>
 
-<!-- <section> -->
+<section>
 	<div class="name">{name}</div>
     <div class="stat">{stat}</div>
-<!-- </section> -->
+</section>
 
 <style>
 	section {
 		display: flex;
-		flex-direction: column;
+		flex-direction: row;
 		align-items: center;
 	}
 	.stat {
