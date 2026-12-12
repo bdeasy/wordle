@@ -3,10 +3,10 @@
 	export let name: string;
 </script>
 
-// <section>
+<!-- <section> -->
 	<div class="name">{name}</div>
     <div class="stat">{stat}</div>
-// </section>
+<!-- </section> -->
 
 <style>
 	section {
