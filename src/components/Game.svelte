@@ -207,21 +207,9 @@
 		<h2 class="historical">Statistics not available for historical games</h2>
 	{:else}
 		<Statistics data={stats} />
-		<!-- <Distribution distribution={stats.guesses} {game} /> -->
 	{/if}
-	<!-- <Separator visible={!game.active}>
-		<Timer
-			slot="1"
-			bind:this={timer}
-			on:timeup={() => (showRefresh = true)}
-			on:reload={reload}
-		/> -->
-		<Share slot="2" state={game} />
-	<!-- </Separator> -->
-	<!-- <ShareGame wordNumber={game.wordNumber} /> -->
-	{#if !game.active}
-		<!-- <Definition {word} alternates={2} /> -->
-	{:else}
+	<Share state={game} />
+	{#if game.active}
 		<!-- Fade with delay is to prevent a bright red button from appearing as soon as refresh is pressed -->
 		<div
 			in:fade={{ delay: 300 }}
