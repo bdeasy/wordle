@@ -15,7 +15,7 @@
 	import { Toaster } from "./components/widgets";
 	import { setContext } from "svelte";
 
-	document.title = "Wordle+ | An infinite word guessing game";
+	document.title = "Baby Deasy | Guess Baby Deasy's birth name in 6 guesses.";
 </script>
 
 <script lang="ts">
