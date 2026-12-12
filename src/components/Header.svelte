@@ -47,7 +47,7 @@
 			toaster.pop(modeData.modes[$mode].name);
 		}}
 	>
-		wordle+
+		baby deasy
 	</h1>
 	<div class="icons">
 		{#if showStats}
