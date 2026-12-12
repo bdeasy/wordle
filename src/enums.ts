@@ -1,7 +1,7 @@
 export enum GameMode {
-	// "daily",
+	"daily"
 	// "hourly",
-	"infinite"
+	// "infinite"
 	// "minutely",
 };
 
