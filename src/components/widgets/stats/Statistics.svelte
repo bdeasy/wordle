@@ -18,11 +18,11 @@
 </script>
 
 <h3>Baby Stats</h3>
-<div>
-	{#each stats as stat}
+{#each stats as stat}
+    <div>
 		<Stat name={stat[0]} stat={stat[1]} /><br />
-	{/each}
-</div>
+    </div
+{/each}
 
 <style>
 	div {
